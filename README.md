@@ -1,18 +1,8 @@
+## <div align="center">Salutations. I am Maïken, forever student and developer.</div>  
+
+## My Skill Set
 <div align="center">
-<img src="https://avatars.githubusercontent.com/u/107373121?v=4" align="center" style="width: 100%" />
-</div>  
-  
-
-### <div align="center">Salutations. I am Maïken, forever student and developer.</div>  
-  
-
-<br/>  
-
-
-## My Skill Set  
 <table><tr><td valign="top" width="33%">
-
-
 
 ### Frontend  
 <div align="center">  
@@ -64,6 +54,7 @@
 </div>
 
 </td></tr></table>  
+</div>
 
 <br/>  
 
@@ -87,25 +78,6 @@
 
 <br/>  
 
-
-## Recent Blog Posts  
-  
-
-<br/>  
-
-  
-
-<br/>  
-
 <div align="center">
 <img src="https://komarev.com/ghpvc/?username=RaskieL&&style=flat-square" align="center" />
 </div>  
-  
-
-<br/>  
-
-<div align="center"></div>
-<br />
-
-----
-<div align="center">Generated using <a href="https://profilinator.rishav.dev/" target="_blank">Github Profilinator</a></div>
